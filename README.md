@@ -1,46 +1,53 @@
-# Getting Started with Create React App
+# Ecommerce Web Application
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A responsive ecommerce web application built using React, TypeScript, MobX, Context API, and React Router.  
+This project was created as part of an assignment to demonstrate frontend development skills, API integration, routing, state management, responsive UI handling, and testing practices.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+# Objective
 
-### `npm start`
+The objective of this project is to create a basic ecommerce web application where users can:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- Browse products
+- View detailed product information
+- Filter products by categories
+- Add items to cart
+- View cart totals
+- Experience responsive UI and smooth interactions
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+---
 
-### `npm test`
+# Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Home Page (Product Listing)
 
-### `npm run build`
+- Displayed products in a responsive grid layout
+- Each product card contains:
+  - Product Image
+  - Product Title
+  - Product Price
+  - Add To Cart Button
+- Clicking product image opens Product Details page
+- Products are fetched dynamically from API
+- Category filters are fetched dynamically from API
+- Category based filtering calls APIs directly
+- No local filtering implemented
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Category Filters
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- Horizontal scrollable category section
+- Category image with category name
+- API based category filtering
+- "View More" functionality implemented for categories/products
+- Responsive category UI
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## Product Detail Page
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+- Dynamic routing implemented using:
+```bash
+/product/:id/details
